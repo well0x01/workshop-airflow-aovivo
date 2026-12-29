@@ -16,24 +16,6 @@ As imagens mais recentes do Astro Runtime utilizam instruções `--mount` no bui
 sudo pacman -S docker-buildx
 
 ```
-# Workshop Airflow ao Vivo
-
-Projeto de orquestração de pipelines de dados utilizando **Apache Airflow** gerenciado localmente via **Astro CLI** e **Docker**.
-
-## Pré-requisitos
-
-- **Python** `>= 3.12`
-- **Poetry** (gerenciamento de dependências via `pyproject.toml`)
-- **Docker** com o plugin **Buildx** (`docker-buildx`) habilitado para suporte ao BuildKit
-- **Astro CLI**
-
-### Nota para Linux / Arch (CachyOS)
-As imagens mais recentes do Astro Runtime utilizam instruções `--mount` no build, exigindo o plugin **Buildx**:
-
-```bash
-sudo pacman -S docker-buildx
-
-```
 
 Ative o BuildKit no `/etc/docker/daemon.json` se ainda não estiver habilitado:
 
