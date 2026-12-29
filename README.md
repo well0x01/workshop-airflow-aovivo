@@ -66,14 +66,11 @@ workshop-airflow-aovivo/
 ├── docs/
 │   └── assets/              # Imagens e evidências do projeto
 ├── include/                 # Arquivos auxiliares e scripts de apoio
-├── plugins/                 # Plugins customizados do Airflow
 ├── tests/
 │   └── dags/                # Testes automatizados das DAGs
 ├── .dockerignore
-├── .env                     # Variáveis de ambiente locais
 ├── .gitignore
 ├── .python-version
-├── airflow_settings.yaml    # Configurações locais (conexões, variáveis, pools)
 ├── Dockerfile               # Imagem base do Astro Runtime
 ├── packages.txt             # Pacotes do sistema operacional (apt)
 ├── pyproject.toml           # Metadados e dependências Poetry
@@ -105,8 +102,8 @@ workshop-airflow-aovivo/
    ```
 
 5. **Acesse os serviços locais:**
-   - **Airflow UI:** `http://workshop-airflow-aovivo.localhost:6563` *(ou a URL exibida no seu terminal)*
-   - **Postgres DB:** `postgresql://localhost:5432/postgres` (usuário/senha padrão: `postgres` / `postgres`)
+   - **Airflow UI:** `http://localhost` *(ou a URL exibida no seu terminal)*
+   - **Postgres DB:** `postgresql://localhost:5432/postgres`
 
 6. **Acompanhe a DAG e os dados:**
    - Na interface do Airflow, ative e monitore a DAG **`capturar_pokemon`** (agendada com cron `* * * * *`).
