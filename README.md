@@ -15,7 +15,7 @@ As imagens mais recentes do Astro Runtime utilizam instruções `--mount` no bui
 ```bash
 sudo pacman -S docker-buildx
 
-```markdown
+```
 # Workshop Airflow ao Vivo
 
 Projeto de orquestração de pipelines de dados utilizando **Apache Airflow** gerenciado localmente via **Astro CLI** e **Docker**.
