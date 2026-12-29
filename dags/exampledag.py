@@ -27,7 +27,7 @@ import requests
 
 # Define the basic parameters of the Dag, like schedule and start_date
 @dag(
-    start_date=datetime(2025, 4, 22),
+    start_date=datetime(2026, 12, 29),
     schedule="@daily",
     doc_md=__doc__,
     default_args={"owner": "Astro", "retries": 3},
